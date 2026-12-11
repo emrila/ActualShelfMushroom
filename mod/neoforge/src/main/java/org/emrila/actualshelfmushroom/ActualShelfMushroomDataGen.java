@@ -21,7 +21,7 @@ public class ActualShelfMushroomDataGen {
 
     @SubscribeEvent
     public static void gatherClientData(GatherDataEvent.Client event) {
-        event.createProvider(ModModelProvider::new);
+        event.addProvider(ModModelProvider::new);
     }
 
     private static class ModModelProvider extends ModelProvider {
